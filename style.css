@@ -1,0 +1,67 @@
+*{
+    padding: 0em;
+    margin: 0.5em;
+    background-color: black;
+}
+body{
+    color: white;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    padding-top: 4.5em;
+}
+h1{
+    font-size: 1.5em;
+}
+h2{
+    font-size: 0.8em;
+    color: rgb(255, 255, 255, 0.65);
+}
+.navbar{
+    padding: 1em;
+    height: 2.5em;
+    display: flex;
+    flex: 1;
+    border-bottom: 0.05em solid rgb(128, 128, 128, 50%);
+    align-items: center;
+    position: fixed;
+    width: 100%;
+    top: 0;
+}
+.nav{
+    display: flex;
+    align-items: center;
+    margin-left: 1em;
+}
+.leftnav{
+    display: flex;
+    margin-left: auto;
+    flex-wrap: wrap;
+    column-gap: 0.15em;
+    align-items: center;
+    margin-right: 1em;
+}
+.txt1{
+    font-size: 3em;
+    width: 55%;
+    display: flex;
+    height: 10em;
+    align-items: end;
+}
+#sgn{
+    background-color: white;
+    border-radius: 0.3em;
+}
+#sgn h2{
+    background-color: white;
+    color: black;
+}
+ul{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    font-size: 1.5em;
+}
+.txt2{
+    color: rgb(255, 255, 255, 50%);
+    display: flex;
+    margin-left: 3em;
+}
